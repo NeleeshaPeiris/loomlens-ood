@@ -1,7 +1,7 @@
 # LoomLens — Module 3: Unsupervised OOD Discovery (DINOv2 + PatchCore)
 
 **Project:** LoomLens (CM2900 Industry-Based AI Software Project — University of Moratuwa × Zone24×7)  
-**Owner:** Peiris M.R.R.A.N. (`245527C`) — Unsupervised Discovery & Active Learning Lead
+**Owner:** Peiris M.R.R.A.N. — Unsupervised Discovery & Active Learning Lead
 
 ## Overview
 This repository contains the core prototype for **Module 3 (REQ-4.1)**: an unsupervised Out-of-Distribution (OOD) anomaly discovery agent using **DINOv2** patch embeddings and a **PatchCore** memory bank.
