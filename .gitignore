@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets & saved model files
+data/
+outputs/
+*.pt
+*.pth
